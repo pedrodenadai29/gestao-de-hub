@@ -1,30 +1,45 @@
-# Gestão de Hub
+# Gestão de HUB
 
-## Objetivo
+Aplicação web para acompanhar o fluxo interno de materiais, registrar divergências e monitorar indicadores operacionais do HUB.
 
-Projeto destinado a organizar a distribuição interna de materiais dentro de uma empresa, conectando a estrutura logística dos materiais às etapas necessárias para a fabricação de produtos acabados.
+## Funcionalidades identificadas
 
-A proposta é centralizar a consulta e a gestão do fluxo interno de materiais, oferecendo uma referência comum para as áreas envolvidas no abastecimento e na movimentação dos itens.
+- Painel diário e painel de gestão acumulada.
+- Acompanhamento do fluxo por setores e operações do roteiro.
+- Registro manual de erros e divergências.
+- Gestão de registros e auditoria de operações.
+- Importação de planilha XLSX.
+- Exportação de relatórios e históricos para XLSX.
+- Indicadores, gráficos e visualizações de fluxo.
+- Ajuste de registros, filtros e visualização de históricos.
 
-## Escopo inicial
+## Tecnologias
 
-- **Distribuição interna:** organização do fluxo de materiais entre os pontos e etapas da operação.
-- **Estrutura logística:** representação da relação entre materiais e processos de fabricação.
-- **Apoio à produção:** disponibilização de uma visão organizada dos materiais necessários ao fluxo produtivo.
+- HTML5, CSS3 e JavaScript.
+- Chart.js e Highcharts (recursos externos carregados por CDN).
+- Persistência local no navegador por meio de `localStorage`.
+- Importação e exportação de planilhas XLSX conforme as bibliotecas carregadas pela página.
 
-Os itens acima representam a finalidade descrita para o projeto, não uma lista de funcionalidades já homologadas.
+## Executar localmente
 
-## Tecnologias previstas
+Na raiz do projeto, inicie um servidor estático:
 
-A descrição inicial do projeto indica uma aplicação web com HTML, CSS e JavaScript. Como esses arquivos ainda não estão versionados nesta branch, a arquitetura efetivamente implementada não pode ser confirmada.
+```bash
+python -m http.server 8000
+```
 
-## Estado do repositório
+Acesse `http://localhost:8000` no navegador. A primeira abertura requer conexão com a internet para carregar bibliotecas e fontes externas referenciadas por CDN.
 
-`main` contém atualmente apenas este `README.md`. Não há código-fonte, telas, modelo de dados, APIs, banco de dados, testes ou configuração de publicação versionados. Portanto, ainda não existe um procedimento de instalação ou execução que possa ser documentado com segurança.
+## Persistência e limites
 
-## Próximas definições para a implementação
+O código utiliza cache no navegador para manter setores, registros, fluxo de erros, horas de erro e lotes conferidos. Essa persistência é local à origem/perfil do navegador e não representa sincronização entre usuários ou dispositivos. Não foi identificado backend ou banco de dados centralizado nos três arquivos recebidos.
 
-- Mapear os pontos de origem, destino e regras de movimentação dos materiais.
-- Definir cadastros, identificadores e relacionamentos necessários.
-- Especificar perfis de acesso e responsabilidades operacionais.
-- Versionar a aplicação e documentar instalação, configuração, persistência e testes quando esses componentes existirem.
+O projeto deve ser tratado como aplicação local. Antes de disponibilizar em rede, implementar autenticação, autorização no servidor, persistência compartilhada, backup e auditoria centralizada.
+
+## Estrutura
+
+- `index.html`: interface, modais, dashboards e carregamento das bibliotecas.
+- `style.css`: identidade visual e responsividade.
+- `script.js`: estado, cache, registros, indicadores, gráficos, importação/exportação e interações.
+
+Consulte [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) e [CHANGELOG.md](CHANGELOG.md).
