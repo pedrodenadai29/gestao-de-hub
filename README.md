@@ -1,6 +1,8 @@
 # Gestão de HUB
 
-**Classificação:** aplicação interna de apoio operacional
+**Demonstração:** Aplicação web local, com persistência no navegador.
+
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/gestao-de-hub/actions)
 
 ## Visão geral
 
