@@ -8,6 +8,12 @@
 
 Aplicação web para acompanhar o fluxo interno de materiais, registrar divergências e monitorar indicadores operacionais do HUB.
 
+## Demonstração visual
+
+![Prévia real da aplicação](docs/demo-preview.jpg)
+
+Painel diário da demonstração local com base vazia; os indicadores não representam dados de produção.
+
 ## Funcionalidades
 
 - Painel diário e painel de gestão acumulada.
