@@ -1,6 +1,6 @@
 # Gestão de HUB
 
-**Classificação:** aplicação interna de apoio operacional · **Visibilidade:** pública · **Branch principal:** `main`
+**Classificação:** aplicação interna de apoio operacional
 
 ## Visão geral
 
@@ -21,7 +21,7 @@ HTML5, CSS3 e JavaScript. Chart.js e Highcharts são carregados por CDN. A persi
 
 ## Requisitos e execução
 
-Requer navegador moderno e conexão com internet para bibliotecas e fontes externas carregadas por CDN. Na raiz, execute:
+Requer navegador moderno e conexão com internet para bibliotecas e fontes externas carregadas por CDN. Para servir os arquivos localmente com o comando abaixo, utilize Python 3 instalado e execute na raiz do projeto:
 
 ```bash
 python -m http.server 8000
