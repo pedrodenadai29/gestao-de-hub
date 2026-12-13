@@ -2,7 +2,7 @@
 
 **Demonstração:** Aplicação web local, com persistência no navegador.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/gestao-de-hub/actions)
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/material-flow-management/actions)
 
 ## Visão geral
 
