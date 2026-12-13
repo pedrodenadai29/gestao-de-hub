@@ -1,50 +1,43 @@
-# Gestão de HUB
+# Material Flow & Hub Management
 
-**Demonstração:** Aplicação web local, com persistência no navegador.
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/gestao-de-hub/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/gestao-de-hub/actions)
+## Overview
 
-## Visão geral
+Local web application for internal material flow monitoring, discrepancy reporting and operational hub management.
 
-Aplicação web para acompanhar o fluxo interno de materiais, registrar divergências e monitorar indicadores operacionais do HUB.
+## Features
 
-## Demonstração visual
+- Daily dashboard and cumulative management view.
+- Material flow by sector and routing operation; discrepancy registration, adjustment and lookup.
+- Audit records, XLSX import, report/history export, KPIs, charts and filters.
 
-![Prévia real da aplicação](docs/demo-preview.jpg)
+## Visual demonstration
 
-Painel diário da demonstração local com base vazia; os indicadores não representam dados de produção.
+![Hub dashboard — empty demonstration](https://raw.githubusercontent.com/pedrodenadai29/pedrodenadai29/f6f7206f326c75eed7453d5fefc416accbfad204/docs/previews/gestao-de-hub.jpg)
 
-## Funcionalidades
+Reviewed dashboard with no production records.
 
-- Painel diário e painel de gestão acumulada.
-- Acompanhamento do fluxo por setores e operações do roteiro.
-- Registro, ajuste e consulta de erros/divergências.
-- Gestão de registros e auditoria de operações.
-- Importação de planilhas XLSX e exportação de relatórios/históricos.
-- Indicadores, gráficos, filtros e visualizações de fluxo.
+## Technology stack
 
-## Tecnologias e arquitetura
+HTML, CSS, JavaScript, Chart.js and Highcharts; CDN resources; browser localStorage.
 
-HTML5, CSS3 e JavaScript. Chart.js e Highcharts são carregados por CDN. A persistência identificada é local ao navegador por localStorage; não foi identificado backend ou banco centralizado nos arquivos recebidos.
+## Installation and usage
 
-## Requisitos e execução
-
-Requer navegador moderno e conexão com internet para bibliotecas e fontes externas carregadas por CDN. Para servir os arquivos localmente com o comando abaixo, utilize Python 3 instalado e execute na raiz do projeto:
+Use a modern browser and internet access for external assets. With Python 3 installed, run:
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`.
+Open `http://localhost:8000`.
 
-## Dados, segurança e limitações
+## Data, security and limitations
 
-A persistência é local à origem/perfil do navegador e não sincroniza entre usuários ou dispositivos. Trate como aplicação local. Antes de disponibilizar em rede, implementar autenticação/autorização no servidor, persistência compartilhada, backup e auditoria centralizada.
+Local browser storage is limited to its origin and profile. There is no identified backend or shared database in this version. Do not use this demonstration as a multi-user operational system without server-side authorization, shared persistence, centralized audit and backup.
 
-## Estrutura principal
+## Project documentation
 
-- `index.html`: navegação, painéis, formulários e modais.
-- `style.css`: apresentação e responsividade.
-- `script.js`: estado, cache, registros, indicadores, gráficos e operações de planilha.
+[Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-Consulte `PROJECT_CONTEXT.md` e `CHANGELOG.md`.
+The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
